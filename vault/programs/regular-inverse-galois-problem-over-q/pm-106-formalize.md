@@ -6,7 +6,7 @@ title: "Formalize Regular Inverse Galois Problem over Q in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/regular-inverse-galois-problem-over-q/#step-pm-106-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Regular
 ### Unlocks
 
 - [[programs/regular-inverse-galois-problem-over-q/pm-106-frontier|Map barriers, subcases & attack frontier for Regular Inverse Galois Problem over Q]]
+- [[programs/regular-inverse-galois-problem-over-q/frt_33df0b9dd773|Push the frontier: Regular Inverse Galois Problem over Q]]
 
 <!-- agihome:end -->
 

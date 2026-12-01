@@ -27,6 +27,8 @@ For every finite group G, does there exist a finite Galois extension F/Q(T) with
 
 - [[programs/regular-inverse-galois-problem-over-q/pm-106-formalize|Formalize Regular Inverse Galois Problem over Q in Lean 4]] `verified` · w20
 - [[programs/regular-inverse-galois-problem-over-q/pm-106-frontier|Map barriers, subcases & attack frontier for Regular Inverse Galois Problem over Q]] `verified` · w30
+- [[programs/regular-inverse-galois-problem-over-q/frt_33df0b9dd773|Push the frontier: Regular Inverse Galois Problem over Q]] `verified` · w60
+- [[programs/regular-inverse-galois-problem-over-q/task_db42d5e0a23b7a80|Build a parallel regular dihedral cover of degree eight over Q]] `verified` · w10
 
 <!-- agihome:end -->
 

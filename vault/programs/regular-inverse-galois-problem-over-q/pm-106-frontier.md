@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Regular Inverse Galois Prob
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/regular-inverse-galois-problem-over-q/#step-pm-106-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/regular-inverse-galois-problem-over-q/pm-106-formalize|Formalize Regular Inverse Galois Problem over Q in Lean 4]]
+
+### Unlocks
+
+- [[programs/regular-inverse-galois-problem-over-q/frt_33df0b9dd773|Push the frontier: Regular Inverse Galois Problem over Q]]
 
 <!-- agihome:end -->
 
